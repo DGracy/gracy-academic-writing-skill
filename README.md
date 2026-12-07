@@ -1,36 +1,31 @@
-# Gracy Academic Writing Skill
+# Writing Lab
 
-面向科研论文的模块化 AI 学术写作助手。提供 **16 个独立写作模块**、一份可在 GitHub 阅读的 **学术写作知识库**，并以科学准确性和 Word 友好输出为默认原则。
+*Academic Writing Skill & Knowledge Base*
 
-> **当前状态：v1.0.0 草稿**。此分支用于审阅；尚未在特定 Skill 客户端完成端到端执行测试。
+Created and maintained by Gracy
 
-## 项目介绍 | About
+## About
 
-本项目的设计灵感来源于 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)。参考原项目的学术写作功能设计，本项目重新组织和编写相关模块，并引入 Gracy 独立整理的学术写作知识库、统一任务路由及科学严谨性规则。
+Gracy's Writing Lab 是一个结合个人学习积累与科研论文写作需求的学术写作项目，包含模块化 AI 写作 Skill 和独立整理的学术写作知识库。
 
-Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing), this project reworks academic writing workflows and adds modular task routing, a personally curated writing knowledge base, and scientific integrity guidelines.
+项目聚焦学术语言表达、逻辑组织、科研结果呈现及论文审查，并将随个人学习与科研实践持续更新。
 
-感谢原作者的贡献。本项目并非官方版本，不代表原作者背书。
+## What's Inside
 
-## 主要改进 | Key Improvements
+- **Academic Writing Skill**：16 个独立写作模块，覆盖论文翻译、润色、逻辑检查、科研绘图、实验分析与论文审查。
+- **Academic Writing Knowledge Base**：9 个学术写作主题，涵盖常用学术表达、逻辑连接词、文献引用、论证方法及写作结构。
+- **Getting Started**：ChatGPT 与 Claude 的安装教程、模块调用方式及使用示例。
 
-| 方面 | 原项目 | Gracy 版本 |
-|---|---|---|
-| 功能组织 | 写作 Prompt 集合与 Skills 推荐 | 16 个独立模块与统一路由 |
-| 输出 | Word 与 LaTeX | 默认 Word 友好文本 |
-| 调用 | 选择对应 Prompt | 中文自然语言与独立指令 |
-| 知识资源 | 写作提示与外部 Skills 推荐 | 个人独立整理的知识库 |
-| 知识库控制 | 未见本项目定义的三模式 | OFF / AUTO / SUGGEST |
-| 质量控制 | 各任务约束与审稿提示 | 模块隔离、科学原意与证据强度保护 |
-| 验证 | — | 测试案例与评价标准（尚未运行验证） |
+## Table of Contents
 
-## 设计原则
+- [Part I · 学术写作功能模块](#part-i)
+- [Part II · 学术写作知识库](#part-ii)
+- [Part III · Skill 安装与使用指南](#part-iii)
+- [Part IV · 来源与致谢](#part-iv)
 
-1. **单模块隔离：** 指定任务只运行对应模块，不擅自执行深度润色、全文审稿等其他任务。
-2. **科学准确性：** 不编造文献、数据、机制或因果关系；保留限定条件与引用。
-3. **问题与改进驱动：** 先评价实际表达效果，再按需从知识库寻找改进方法。没有使用模板不等于错误。
-4. **Word 优先：** 论文正文为可直接复制的普通文本，不默认提供 LaTeX。
-5. **透明反馈：** 报告所执行模块与知识库状态。知识库使用说明不等于模型内部过程的审计证明。
+---
+
+<a id="part-i"></a>
 
 ## Part I：学术写作功能模块 / Writing Modules
 
@@ -60,6 +55,8 @@ Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/aweso
 - **逻辑检查**是终稿红线核对；**Reviewer 审查**是科学研究和论文整体评价。
 - **实验绘图推荐**帮助选择展示方式；**实验分析**负责审慎地解释已有结果。
 
+<a id="part-ii"></a>
+
 ## Part II：学术写作知识库 / Academic Writing Knowledge Base
 
 打开 [完整知识库（中文说明 + 英文句式）](references/academic-writing-knowledge.md)；也可以从下表进入各章节：
@@ -76,53 +73,11 @@ Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/aweso
 | 08 | [论文章节写作指南 / Manuscript Section Guide](references/academic-writing-knowledge.md#08-manuscript-section-guide) |
 | 09 | [学术限定语与证据强度 / Hedging & Claim Strength](references/academic-writing-knowledge.md#09-hedging-claim-strength) |
 
-知识库由 Gracy 独立整理，涵盖过渡表达、文献综合、段落组织与科研论文适配原则。它是**可选表达资源**，不是强制性评价标准。
+知识库由 Gracy 独立整理，为学术写作、修改与润色提供参考。
 
-## Part III：Skill 使用指南 / Usage
+<a id="part-iii"></a>
 
-### 调用指定模块
-
-```text
-/shorten --kb=off
-请将下面英文段落减少约 10 个单词，保持引用、数值和原意：
-
-[粘贴段落]
-```
-
-```text
-/polish-en --kb=suggest
-请重点检查 Discussion 的句间衔接，并提供知识库中的可选表达：
-
-[粘贴段落]
-```
-
-```text
-/phrasebank
-有哪些表达适合说明两篇研究在结果上存在差异？
-```
-
-这些 `/shorten` 等命令是此 Skill 定义的**文本触发指令**，不是 GitHub 或 ChatGPT 平台内置的原生命令。需要先在支持读取 Skill 文件的 AI 环境中加载 SKILL.md 后使用；在未加载 Skill 的新聊天中仅输入命令不能保证自动执行。
-
-### 三种知识库模式
-
-| 参数 | 行为 |
-|---|---|
-| `--kb=off` | 不主动读取个人知识库，仅执行任务模块 |
-| `--kb=auto` | 默认；发现相关问题或明显提升空间时参考知识库，不额外输出句式教学 |
-| `--kb=suggest` | 发现相关问题或提升空间时，补充 1–3 条有实际价值的表达建议，并标明知识板块 |
-
-用户可以直接用中文说“帮我缩写”或“润色并给知识库里的表达建议”，无需记住指令。显式指令优先用于明确模块边界。
-
-### 模块指示
-
-正常输出正文之前，显示类似：
-
-```text
-[Module] 04 缩写 / Condensation
-[Knowledge Base] OFF（未使用）
-```
-
-正文仍遵守所选模块自己的输出格式。**模块与知识库状态是执行声明，不是独立的系统审计日志。**
+## Part III：Skill 安装与使用指南 / Installation & Usage
 
 ### 安装教程 / Installation
 
@@ -170,9 +125,55 @@ Project 是替代工作流，不等同于原生 Skill 安装；文件检索及�
 
 平台界面与权限可能变化。以上步骤依据 2026 年 12 月查阅的官方文档整理，本项目尚未完成两平台的实际安装和端到端验证。仓库更新后需重新下载并按平台方式更新已安装的 Skill。
 
+### 调用指定模块
+
+```text
+/shorten --kb=off
+请将下面英文段落减少约 10 个单词，保持引用、数值和原意：
+
+[粘贴段落]
+```
+
+```text
+/polish-en --kb=suggest
+请重点检查 Discussion 的句间衔接，并提供知识库中的可选表达：
+
+[粘贴段落]
+```
+
+```text
+/phrasebank
+有哪些表达适合说明两篇研究在结果上存在差异？
+```
+
+这些 `/shorten` 等命令是此 Skill 定义的**文本触发指令**，不是 GitHub 或 ChatGPT 平台内置的原生命令。需要先在支持读取 Skill 文件的 AI 环境中加载 SKILL.md 后使用；在未加载 Skill 的新聊天中仅输入命令不能保证自动执行。
+
+### 三种知识库模式
+
+| 参数 | 行为 |
+|---|---|
+| `--kb=off` | 不主动读取个人知识库，仅执行任务模块 |
+| `--kb=auto` | 默认；发现相关问题或明显提升空间时参考知识库，不额外输出句式教学 |
+| `--kb=suggest` | 发现相关问题或提升空间时，补充 1–3 条有实际价值的表达建议，并标明知识板块 |
+
+用户可以直接用中文说“帮我缩写”或“润色并给知识库里的表达建议”，无需记住指令。显式指令优先用于明确模块边界。
+
+### 模块指示
+
+正常输出正文之前，显示类似：
+
+```text
+[Module] 04 缩写 / Condensation
+[Knowledge Base] OFF（未使用）
+```
+
+正文仍遵守所选模块自己的输出格式。**模块与知识库状态是执行声明，不是独立的系统审计日志。**
+
+<a id="part-iv"></a>
+
 ## Part IV：来源与致谢
 
-改编思路参考 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)。详细来源、版权边界与课堂材料说明见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+本项目的写作功能设计参考 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)，并重新组织和编写相关模块，加入独立整理的学术写作知识库。感谢原作者的贡献。详细来源与版权说明见 [ATTRIBUTION.md](ATTRIBUTION.md)。
 
 ## 测试与限制
 
