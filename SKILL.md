@@ -1,6 +1,6 @@
 ---
 name: gracy-academic-writing-skill
-description: A modular, Word-friendly scientific writing skill with sixteen independent modules and a queryable academic writing knowledge base. Use for academic translation, rewriting, condensation, expansion, polishing, logic checks, naturalization, figures, captions, results analysis, and manuscript review.
+description: Academic writing skill for translation, rewriting, shortening, expansion, polishing, logic checks, figures, captions, results analysis, review, and phrasebank queries.
 version: 1.0.0
 ---
 
