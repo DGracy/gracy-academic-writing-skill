@@ -68,7 +68,7 @@ Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/aweso
 |---|---|
 | 01 | [引言写作 / Introduction](references/academic-writing-knowledge.md#01-introduction) |
 | 02 | [逻辑连接词与过渡表达 / Logical Transitions](references/academic-writing-knowledge.md#02-logical-transitions) |
-| 03 | [文献综合 / Literature Synthesis](references/academic-writing-knowledge.md#03-literature-synthesis) |
+| 03 | [引用多篇文献 / Citing Multiple Sources](references/academic-writing-knowledge.md#03-citing-multiple-sources) |
 | 04 | [学术论证 / Argumentation](references/academic-writing-knowledge.md#04-argumentation) |
 | 05 | [批判性分析 / Critical Analysis](references/academic-writing-knowledge.md#05-critical-analysis) |
 | 06 | [结论写作 / Conclusion](references/academic-writing-knowledge.md#06-conclusion) |
