@@ -17,7 +17,7 @@ Gracy's Writing Lab 是一个结合个人学习积累与科研论文写作需求
 ## What's Inside
 
 - **Academic Writing Skill**：16 个独立写作模块，覆盖论文翻译、润色、逻辑检查、科研绘图、实验分析与论文审查。
-- **Academic Writing Knowledge Base**：9 个学术写作主题，涵盖常用学术表达、逻辑连接词、文献引用、论证方法及写作结构。
+- **Academic Writing Knowledge Base**：7 个学术写作主题，涵盖常用学术表达、逻辑连接词、文献引用、论证方法及写作结构。
 - **Getting Started**：ChatGPT 与 Claude 的安装教程、模块调用方式及使用示例。
 
 ## Table of Contents
@@ -76,8 +76,6 @@ Gracy's Writing Lab 是一个结合个人学习积累与科研论文写作需求
 | 05 | [批判性分析 / Critical Analysis](references/academic-writing-knowledge.md#05-critical-analysis) |
 | 06 | [结论写作 / Conclusion](references/academic-writing-knowledge.md#06-conclusion) |
 | 07 | [段落结构 / Paragraph Structure](references/academic-writing-knowledge.md#07-paragraph-structure) |
-| 08 | [论文章节写作指南 / Manuscript Section Guide](references/academic-writing-knowledge.md#08-manuscript-section-guide) |
-| 09 | [学术限定语与证据强度 / Hedging & Claim Strength](references/academic-writing-knowledge.md#09-hedging-claim-strength) |
 
 知识库由 Gracy 独立整理，为学术写作、修改与润色提供参考。
 
