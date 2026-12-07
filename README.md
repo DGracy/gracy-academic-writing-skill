@@ -4,6 +4,26 @@
 
 > **当前状态：v1.0.0 草稿**。此分支用于审阅；尚未在特定 Skill 客户端完成端到端执行测试。
 
+## 项目介绍 | About
+
+本项目的设计灵感来源于 [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)。参考原项目的学术写作功能设计，本项目重新组织和编写相关模块，并引入 Gracy 独立整理的学术写作知识库、统一任务路由及科学严谨性规则。
+
+Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing), this project reworks academic writing workflows and adds modular task routing, a personally curated writing knowledge base, and scientific integrity guidelines.
+
+感谢原作者的贡献。本项目并非官方版本，不代表原作者背书。
+
+## 主要改进 | Key Improvements
+
+| 方面 | 原项目 | Gracy 版本 |
+|---|---|---|
+| 功能组织 | 写作 Prompt 集合与 Skills 推荐 | 16 个独立模块与统一路由 |
+| 输出 | Word 与 LaTeX | 默认 Word 友好文本 |
+| 调用 | 选择对应 Prompt | 中文自然语言与独立指令 |
+| 知识资源 | 写作提示与外部 Skills 推荐 | 个人独立整理的知识库 |
+| 知识库控制 | 未见本项目定义的三模式 | OFF / AUTO / SUGGEST |
+| 质量控制 | 各任务约束与审稿提示 | 模块隔离、科学原意与证据强度保护 |
+| 验证 | — | 测试案例与评价标准（尚未运行验证） |
+
 ## 设计原则
 
 1. **单模块隔离：** 指定任务只运行对应模块，不擅自执行深度润色、全文审稿等其他任务。
@@ -56,7 +76,7 @@
 | 08 | [论文章节写作指南 / Manuscript Section Guide](references/academic-writing-knowledge.md#08-manuscript-section-guide) |
 | 09 | [学术限定语与证据强度 / Hedging & Claim Strength](references/academic-writing-knowledge.md#09-hedging-claim-strength) |
 
-知识库包含从课堂写作材料整理的过渡表达、文献综合与段落组织方法，也包含科研论文适配原则。它是**可选表达资源**，不是强制性评价标准。
+知识库由 Gracy 独立整理，涵盖过渡表达、文献综合、段落组织与科研论文适配原则。它是**可选表达资源**，不是强制性评价标准。
 
 ## Part III：Skill 使用指南 / Usage
 
