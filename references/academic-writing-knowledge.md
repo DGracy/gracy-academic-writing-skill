@@ -1,6 +1,6 @@
 # Academic Writing Knowledge Base / 学术写作知识库
 
-> 本知识库服务于人工阅读和 AI 按需参考。它不是强制套用的句式表，也不是评价学术质量的唯一标准。课堂写作材料的短语与项目自行补充的科研写作规则已在板块中区分；内容是整理和适配后的学习笔记，非课堂原件逐字转录。
+> 本知识库服务于人工阅读和 AI 按需参考。它不是强制套用的句式表，也不是评价学术质量的唯一标准。本知识库由 Gracy 独立整理，结合个人学习积累与科研论文写作需求；不收录课堂原件。
 
 ## 目录
 - [01. 引言写作 / Introduction](#01-introduction)
@@ -11,7 +11,7 @@
 - [06. 结论写作 / Conclusion](#06-conclusion)
 - [07. 段落结构 / Paragraph Structure](#07-paragraph-structure)
 - [08. 论文章节写作指南 / Manuscript Section Guide](#08-manuscript-section-guide)
-- [09. 学术限定语与证据强度 / Hedging & Claim Strength](#09-hedging--claim-strength)
+- [09. 学术限定语与证据强度 / Hedging & Claim Strength](#09-hedging-claim-strength)
 
 <a id="01-introduction"></a>
 
