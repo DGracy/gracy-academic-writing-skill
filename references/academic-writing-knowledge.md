@@ -13,6 +13,8 @@
 - [08. 论文章节写作指南 / Manuscript Section Guide](#08-manuscript-section-guide)
 - [09. 学术限定语与证据强度 / Hedging & Claim Strength](#09-hedging--claim-strength)
 
+<a id="01-introduction"></a>
+
 ## 01. 引言写作 / Introduction
 
 用于背景引入、概念界定、研究重要性、研究问题与研究目标。
@@ -32,6 +34,8 @@
 
 ---
 
+<a id="02-logical-transitions"></a>
+
 ## 02. 逻辑连接词与过渡表达 / Logical Transitions
 
 按真实语义关系选择，而不是按词表机械替换。
@@ -49,6 +53,8 @@
 **判断：** 没有显式连接词并不自动构成错误；若语义关系在上下文中不够清晰，适度增加连接词可能显著改善衔接。
 
 ---
+
+<a id="03-literature-synthesis"></a>
 
 ## 03. 文献综合 / Literature Synthesis
 
@@ -72,6 +78,8 @@
 
 ---
 
+<a id="04-argumentation"></a>
+
 ## 04. 学术论证 / Argumentation
 
 组织为可审查的论点、证据及解释，而非堆叠强势措辞。
@@ -92,6 +100,8 @@
 
 ---
 
+<a id="05-critical-analysis"></a>
+
 ## 05. 批判性分析 / Critical Analysis
 
 批判性分析不是使用批判词汇，而是比较证据的质量和范围。
@@ -109,6 +119,8 @@
 
 ---
 
+<a id="06-conclusion"></a>
+
 ## 06. 结论写作 / Conclusion
 
 结论应综合主要发现、回应研究问题并说明边界，不简单复制摘要。
@@ -124,6 +136,8 @@
 
 ---
 
+<a id="07-paragraph-structure"></a>
+
 ## 07. 段落结构 / Paragraph Structure
 
 常见的学术论证段落可以包含：
@@ -134,6 +148,8 @@
 **不是硬性三句式：** Methods 的步骤描述、Results 的精确结果报告、图注及高度简洁的技术说明，未必需要总结句。检查段落是否完成其实际沟通功能，比检查句式数量更重要。
 
 ---
+
+<a id="08-manuscript-section-guide"></a>
 
 ## 08. 论文章节写作指南 / Manuscript Section Guide
 
@@ -151,6 +167,8 @@
 依目标期刊和研究范式调整，不把这一指南当成固定结构。
 
 ---
+
+<a id="09-hedging-claim-strength"></a>
 
 ## 09. 学术限定语与证据强度 / Hedging & Claim Strength
 
