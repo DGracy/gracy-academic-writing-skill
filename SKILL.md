@@ -76,4 +76,4 @@ Then follow only the selected module's specified output contract; additional Wri
 
 ## 7. Source and legal scope
 
-See `ATTRIBUTION.md`. Do not replicate proprietary classroom handouts verbatim; the knowledge base contains condensed, reorganized learning notes and additional scientific-writing adaptations. Repository publicity is controlled by GitHub settings, not this file.
+See `ATTRIBUTION.md`. Do not replicate proprietary classroom handouts verbatim; the knowledge base is personally curated by Gracy and includes scientific-writing adaptations. Repository publicity is controlled by GitHub settings, not this file.
