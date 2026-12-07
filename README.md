@@ -4,6 +4,10 @@
 
 Created and maintained by Gracy
 
+[Launch Prompt Builder（在线指令生成器）](https://dgracy.github.io/gracy-academic-writing-skill/builder/) · [Download Skill](https://github.com/DGracy/gracy-academic-writing-skill/archive/refs/heads/main.zip)
+
+在线生成器需启用 GitHub Pages 后访问。
+
 ## About
 
 Gracy's Writing Lab 是一个结合个人学习积累与科研论文写作需求的学术写作项目，包含模块化 AI 写作 Skill 和独立整理的学术写作知识库。
@@ -127,7 +131,13 @@ Project 是替代工作流，不等同于原生 Skill 安装；文件检索及�
 
 平台界面与权限可能变化。以上步骤依据 2026 年 12 月查阅的官方文档整理，本项目尚未完成两平台的实际安装和端到端验证。仓库更新后需重新下载并按平台方式更新已安装的 Skill。
 
-### 调用指定模块
+### 如何使用 Skill / How to Use
+
+安装后，可以直接用自然语言提出需求，例如“帮我润色这段英文，重点改善句间衔接”。也可以通过在线指令生成器选择写作模块和知识库使用方式，复制生成的指令。
+
+生成器提供两种使用方式：已安装 Skill 时生成简短指令；未安装 Skill 时生成完整写作提示词（包含模块规则，选择参考知识库时附上知识库内容）。
+
+#### 指令调用示例
 
 ```text
 /shorten --kb=off
