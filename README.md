@@ -54,7 +54,7 @@
 | 06 | [结论写作 / Conclusion](references/academic-writing-knowledge.md#06-conclusion) |
 | 07 | [段落结构 / Paragraph Structure](references/academic-writing-knowledge.md#07-paragraph-structure) |
 | 08 | [论文章节写作指南 / Manuscript Section Guide](references/academic-writing-knowledge.md#08-manuscript-section-guide) |
-| 09 | [学术限定语与证据强度 / Hedging & Claim Strength](references/academic-writing-knowledge.md#09-hedging--claim-strength) |
+| 09 | [学术限定语与证据强度 / Hedging & Claim Strength](references/academic-writing-knowledge.md#09-hedging-claim-strength) |
 
 知识库包含从课堂写作材料整理的过渡表达、文献综合与段落组织方法，也包含科研论文适配原则。它是**可选表达资源**，不是强制性评价标准。
 
