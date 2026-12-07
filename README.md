@@ -124,10 +124,51 @@ Inspired by [Leey21/awesome-ai-research-writing](https://github.com/Leey21/aweso
 
 正文仍遵守所选模块自己的输出格式。**模块与知识库状态是执行声明，不是独立的系统审计日志。**
 
-### 加载方法
+### 安装教程 / Installation
 
-将整个仓库目录作为一个 Skill 安装/导入到兼容的 AI 工具中，或在当前会话明确提供根目录 `SKILL.md` 与所需 `modules/` 文件。
-不同 AI 工具的 Skill 安装方式并不相同，本仓库不声称所有平台都能原生识别斜杠指令。
+#### 1. 下载 Skill
+
+在 [仓库首页](https://github.com/DGracy/gracy-academic-writing-skill) 点击 **Code → Download ZIP**，解压后将目录重命名为 `gracy-academic-writing-skill`。保留 SKILL.md、modules/、references/、ATTRIBUTION.md 等文件及相对路径，再将整个文件夹压缩为 ZIP。ZIP 内应包含一层同名目录，而不是额外嵌套目录。
+
+#### 2. ChatGPT
+
+原生 Skills 适用于符合条件的 Business、Enterprise、Healthcare 和 Edu 账户，受工作空间设置限制。
+
+1. 在侧边栏打开 Plugins，进入 Skills 标签页。
+2. 选择 Add → Upload from your computer，上传准备好的 Skill 文件包。
+3. 等待平台扫描，确认 Skill 可用。
+4. 新建对话，输入“使用 gracy-academic-writing-skill，执行 /shorten --kb=off”，并粘贴待修改段落。
+
+官方指南：[Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
+
+**没有原生 Skills 入口时：使用 ChatGPT Project**
+
+1. 新建 Project，例如 Gracy Academic Writing。
+2. 将 SKILL.md 的内容复制到项目指令。
+3. 将 modules/ 中所需的 Markdown 文件及 references/academic-writing-knowledge.md 上传到项目文件。若文件数量受限，可只上传当前需要的模块。
+4. 在项目对话中输入模块指令，并要求根据项目文件执行。
+
+Project 是替代工作流，不等同于原生 Skill 安装；文件检索及任务路由表现可能不同。
+
+#### 3. Claude
+
+1. 在 Settings → Capabilities 中启用代码执行与文件创建（部分界面显示 Create and edit files）。
+2. 打开 Customize → Skills。
+3. 点击 + → Create skill → Upload a skill，上传准备好的 ZIP。
+4. 确认 Skill 已启用。
+5. 新建对话，输入“使用 gracy-academic-writing-skill，执行 /polish-en --kb=suggest”，并粘贴英文段落。
+
+团队或企业账户可能需要管理员启用相关权限。
+
+官方指南：[Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)；[How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)。
+
+#### 4. 安装后验证
+
+- `/shorten --kb=off`：检查是否只缩写并报告字数变化。
+- `/polish-en --kb=suggest`：检查是否在相关时提供知识库表达建议及来源板块。
+- `/phrasebank`：检查是否可以直接查询知识库，而不改写正文。
+
+平台界面与权限可能变化。以上步骤依据 2026 年 12 月查阅的官方文档整理，本项目尚未完成两平台的实际安装和端到端验证。仓库更新后需重新下载并按平台方式更新已安装的 Skill。
 
 ## Part IV：来源与致谢
 
