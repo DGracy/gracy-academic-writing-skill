@@ -5,7 +5,7 @@
 ## 目录
 - [01. 引言写作 / Introduction](#01-introduction)
 - [02. 逻辑连接词与过渡表达 / Logical Transitions](#02-logical-transitions)
-- [03. 文献综合 / Literature Synthesis](#03-literature-synthesis)
+- [03. 引用多篇文献 / Citing Multiple Sources](#03-citing-multiple-sources)
 - [04. 学术论证 / Argumentation](#04-argumentation)
 - [05. 批判性分析 / Critical Analysis](#05-critical-analysis)
 - [06. 结论写作 / Conclusion](#06-conclusion)
@@ -50,31 +50,34 @@
 
 **示例（虚构）：** Earlier studies reported an association between X and Y. However, more recent analyses did not find evidence of the same association. 这是可选的对比显化，不可推断两者严格互相矛盾。
 
-**判断：** 没有显式连接词并不自动构成错误；若语义关系在上下文中不够清晰，适度增加连接词可能显著改善衔接。
 
 ---
 
-<a id="03-literature-synthesis"></a>
+<a id="03-citing-multiple-sources"></a>
 
-## 03. 文献综合 / Literature Synthesis
+## 03. 引用多篇文献 / Citing Multiple Sources
 
-文献综述应综合研究之间的关系，不能只逐篇介绍作者。
+### 引用支持相同观点的多篇文献
 
-**一致与共同点：**
+- [Information] (Author A, Year). Author B (Year) also argues that ...
+- [Information] (Author A, Year; Author B, Year).
+- Author A (Year) and Author B (Year) argue that ...
+
+### 引用持不同观点的文献
+
+- [Information] (Author A, Year). In contrast, Author B (Year) argues that ...
+- Whereas Author A (Year) focuses on ..., Author B (Year) examines ...
+
+### 表达文献之间的共同点与差异
+
 - Both A and B argue that ...
 - Similarly, B reports ...
 - A common feature of both studies is ...
-
-**差异与分歧：**
 - In contrast, B suggests ...
-- Whereas A focuses on ..., B examines ...
 - Despite sharing ..., the studies differ in ...
 
-**整合引文：**
-- [Claim] (Author A, Year; Author B, Year).
-- A (Year) and B (Year) both report ...
+A/B 和 Year 为引用格式占位符；实际引用格式按目标期刊调整。
 
-**关键边界：** 不得因为两篇文章使用相同术语，就自行断言它们观点相同；需要核实研究对象、定义、设计与结论可比性。以上 A/B 为占位符，不是真实文献。
 
 ---
 
@@ -82,19 +85,11 @@
 
 ## 04. 学术论证 / Argumentation
 
-组织为可审查的论点、证据及解释，而非堆叠强势措辞。
-
 **表达示例：**
 - This suggests that ...
 - This finding is consistent with ...
 - A possible explanation is ...
 - Therefore, ...（仅当前文具有足够推理基础）
-
-**检查：**
-1. 论点究竟是什么？
-2. 证据具体支持哪一部分？
-3. 是否隐含未检验的假设？
-4. 是否存在同样合理的替代解释？
 
 课堂材料中的 I argue that ... 更适合立场型论文；科研论文应适应目标章节和证据类型。
 
@@ -104,8 +99,6 @@
 
 ## 05. 批判性分析 / Critical Analysis
 
-批判性分析不是使用批判词汇，而是比较证据的质量和范围。
-
 **可用表达：**
 - This implies that ...（需确保推论有依据）
 - This appears to suggest ...
@@ -113,26 +106,47 @@
 - An alternative explanation is ...
 - Building on A (Year), B (Year) suggests ...（仅在确有承继关系时）
 
-**分析维度：** 方法设计是否匹配研究问题；是否考虑混杂、测量误差和样本选择；不确定性与异质性如何影响结论。
-
-**注意：** 不因出现批判性句式就认为论证充分；必须追问证据。
-
 ---
 
 <a id="06-conclusion"></a>
 
 ## 06. 结论写作 / Conclusion
 
-结论应综合主要发现、回应研究问题并说明边界，不简单复制摘要。
+### Conclusion structure / 结论结构
 
-**来自课堂材料的组织思路：**
-- Brief summary of the main idea — 简要综合核心观点。
-- Restate the position — 回到中心论点。
-- Comment on the future — 提出有依据的未来方向。
+1. Brief summary of the main idea of the essay — 简要总结文章的核心观点。
+2. Restate your position — 重申自己的立场或中心论点。
+3. Comment about the future — 对未来作出展望，例如提出建议（recommendation）。
 
-**可用过渡：** Thus; Therefore; Due to these limitations, ...
+### 1. Brief summary of the main idea of the essay
 
-**科学适配：** 避免超过研究设计的因果宣称；未来工作应对真实尚未解决的局限性，而非泛泛建议“更多研究”。
+**Logical conclusion / 逻辑总结表达**
+
+| 表达 | 功能 |
+|---|---|
+| Thus, ... | 总结或引出推论 |
+| Therefore, ... | 根据前文得出结论 |
+| That is why ... | 解释结论形成的原因 |
+| This example shows that ... / These examples show that ... | 从一个或多个例子归纳观点 |
+| Due to these limitations, ... | 基于前述局限性引出限定性结论 |
+
+### 2. Restate your position
+
+重申文章的中心论点。
+
+**补充表达（本项目新增）：**
+- Overall, this essay argues that ...
+- Taken together, these findings suggest that ...（科研论文适配）
+
+### 3. Comment about the future
+
+例如提出 recommendation（建议）。
+
+**补充表达（本项目新增）：**
+- It is therefore recommended that ...
+- Future research could examine ...
+- Further work is needed to ...
+
 
 ---
 
